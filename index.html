@@ -1,0 +1,215 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f7f8f2">
+    <meta name="description" content="Discover recipes, organize your pantry and plan your meals with CookSmart.">
+
+    <title>CookSmart | Smarter Cooking</title>
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="assets/icons/cooksmart.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+
+    <script src="js/app.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo" data-screen="home">
+                Cook<span>Smart.</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active" data-screen="home">Home</a></li>
+                <li><a href="#recipes" class="nav-link" data-screen="recipes">Recipes</a></li>
+                <li><a href="#planner" class="nav-link" data-screen="planner">Meal Planner</a></li>
+                <li><a href="#pantry" class="nav-link" data-screen="pantry">My Pantry</a></li>
+                <li><a href="#shopping" class="nav-link" data-screen="shopping">Shopping List</a></li>
+                <li><a href="#add-dish" class="nav-link" data-screen="add-dish">Add My Dish</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <!-- HOME SCREEN -->
+        <section class="app-screen active" id="home">
+
+            <section class="hero">
+                <div class="hero-content">
+                    <p class="eyebrow">COOK SMARTER. EAT BETTER.</p>
+
+                    <h1>Your kitchen,<br>your <span>masterpiece.</span></h1>
+
+                    <p class="hero-description">
+                        Discover delicious recipes, organize your ingredients
+                        and make everyday cooking easier.
+                    </p>
+
+                    <button class="primary-button" data-screen="recipes">
+                        Explore Recipes
+                    </button>
+                </div>
+
+                <div class="hero-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1547592180-85f173990554?w=1000"
+                        alt="Fresh healthy meal with vegetables"
+                    >
+                </div>
+            </section>
+
+            <section class="recipes-section">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">GET INSPIRED</p>
+                        <h2>Discover Recipes</h2>
+                    </div>
+
+                    <button class="text-button" data-screen="recipes">
+                        View all →
+                    </button>
+                </div>
+
+                <div class="recipe-grid" id="home-recipe-grid"></div>
+            </section>
+
+            <section class="features-section">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">MORE THAN RECIPES</p>
+                        <h2>Your kitchen, organized.</h2>
+                    </div>
+                </div>
+
+                <div class="features-grid">
+                    <button class="feature-card" data-screen="shopping">
+                        <span class="feature-icon">🛒</span>
+                        <h3>Shopping List</h3>
+                        <p>Keep all your ingredients organized in one place.</p>
+                    </button>
+
+                    <button class="feature-card" data-screen="planner">
+                        <span class="feature-icon">📅</span>
+                        <h3>Meal Planner</h3>
+                        <p>Plan your meals and organize your week.</p>
+                    </button>
+
+                    <button class="feature-card" data-screen="pantry">
+                        <span class="feature-icon">🥑</span>
+                        <h3>Smart Pantry</h3>
+                        <p>Track your ingredients and reduce food waste.</p>
+                    </button>
+                </div>
+            </section>
+
+        </section>
+
+        <!-- RECIPES SCREEN -->
+        <section class="app-screen" id="recipes">
+
+            <div class="page-heading">
+                <p class="eyebrow">FIND YOUR NEXT FAVOURITE</p>
+                <h1>Explore Recipes</h1>
+                <p>Discover something delicious to cook today.</p>
+            </div>
+
+            <div class="search-container">
+                <input type="search" id="recipe-search"
+                    placeholder="Search recipes..." aria-label="Search recipes">
+            </div>
+
+            <div class="recipe-grid" id="all-recipe-grid"></div>
+
+        </section>
+
+        <!-- MEAL PLANNER SCREEN -->
+        <section class="app-screen" id="planner">
+
+            <div class="page-heading">
+                <p class="eyebrow">ORGANIZE YOUR WEEK</p>
+                <h1>Meal Planner</h1>
+                <p>Plan your meals and make cooking easier throughout the week.</p>
+            </div>
+
+            <div class="placeholder-card">
+                <span class="feature-icon">📅</span>
+                <h2>Your weekly meal planner</h2>
+                <p>Your personal weekly meal calendar will be available here.</p>
+            </div>
+
+        </section>
+
+        <!-- PANTRY SCREEN -->
+        <section class="app-screen" id="pantry">
+
+            <div class="page-heading">
+                <p class="eyebrow">KNOW WHAT YOU HAVE</p>
+                <h1>My Pantry</h1>
+                <p>Keep track of your ingredients and their expiration dates.</p>
+            </div>
+
+            <div class="placeholder-card">
+                <span class="feature-icon">🥑</span>
+                <h2>Your smart pantry</h2>
+                <p>Your ingredient inventory will be available here.</p>
+            </div>
+
+        </section>
+
+        <!-- SHOPPING LIST SCREEN -->
+        <section class="app-screen" id="shopping">
+
+            <div class="page-heading">
+                <p class="eyebrow">SHOP SMARTER</p>
+                <h1>Shopping List</h1>
+                <p>Organize everything you need for your next shopping trip.</p>
+            </div>
+
+            <div class="placeholder-card">
+                <span class="feature-icon">🛒</span>
+                <h2>Your shopping list</h2>
+                <p>Your shopping items and shared lists will be available here.</p>
+            </div>
+
+        </section>
+
+        <!-- ADD MY DISH SCREEN -->
+        <section class="app-screen" id="add-dish">
+
+            <div class="page-heading">
+                <p class="eyebrow">SHARE YOUR CREATIVITY</p>
+                <h1>Add My Dish</h1>
+                <p>Create your own recipes and add them to your collection.</p>
+            </div>
+
+            <div class="placeholder-card">
+                <span class="feature-icon">🍳</span>
+                <h2>Create your own recipe</h2>
+                <p>Your personal recipe creation form will be available here.</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <a href="#home" class="logo" data-screen="home">
+                Cook<span>Smart.</span>
+            </a>
+
+            <p>Making everyday cooking smarter and easier.</p>
+            <p class="copyright">© 2026 CookSmart. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
